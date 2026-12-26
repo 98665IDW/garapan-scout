@@ -1,0 +1,122 @@
+[
+  {
+    "cost": "free",
+    "deadline": "2027-01-02",
+    "effort_hours": 20,
+    "name": "Fly.io Hack-mas 2026 — Garapan Scout (entry ini)",
+    "next_step": "Submit link kode + demo sebelum 2 Jan 2027 15:00 WIB.",
+    "notes": "",
+    "prize_usd": 2500,
+    "source": "manual",
+    "status": "active",
+    "url": "https://fly.io/hackmas/"
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-01-16",
+    "effort_hours": 10,
+    "name": "QuillCTF January 2027",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 100,
+    "source": "manual",
+    "status": "active",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-01-17",
+    "effort_hours": 16,
+    "name": "Frontier Security Hackathon 2027",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 3000,
+    "source": "manual",
+    "status": "active",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-01-17",
+    "effort_hours": 20,
+    "name": "ContextCon",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 10000,
+    "source": "manual",
+    "status": "candidate",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-01-20",
+    "effort_hours": 2,
+    "name": "CoinStats registration",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 0,
+    "source": "manual",
+    "status": "candidate",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-01-26",
+    "effort_hours": 24,
+    "name": "Twilio Voice AI Hackathon (Devpost)",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 30000,
+    "source": "manual",
+    "status": "active",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-02-08",
+    "effort_hours": 6,
+    "name": "Assetrix January candidate",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 0,
+    "source": "manual",
+    "status": "candidate",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-02-22",
+    "effort_hours": 40,
+    "name": "PetFinder.my AI Fur Good (Kaggle)",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 50000,
+    "source": "manual",
+    "status": "candidate",
+    "url": ""
+  },
+  {
+    "cost": "free",
+    "deadline": "2027-03-12",
+    "effort_hours": 30,
+    "name": "Nebius AI Builder",
+    "next_step": "",
+    "notes": "",
+    "prize_usd": 20000,
+    "source": "manual",
+    "status": "candidate",
+    "url": ""
+  },
+  {
+    "cost": "deposit",
+    "deadline": "2027-01-05",
+    "effort_hours": 1,
+    "name": "Contoh jebakan: memecoin launchpad mainnet",
+    "next_step": "",
+    "notes": "Contoh jebakan deposit — Scout harus SKIP walau hadiahnya besar.",
+    "prize_usd": 100000,
+    "source": "manual",
+    "status": "candidate",
+    "url": ""
+  }
+]

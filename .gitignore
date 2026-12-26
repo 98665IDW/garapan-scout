@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/garapan.json
+.env
+*.tar.gz
