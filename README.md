@@ -32,7 +32,15 @@ python3 scout.py serve 8080     # phone-first web UI
 python3 -m pytest tests -q      # 12 tests
 ```
 
-Live demo (public, no login): https://garapan-scout-cae4u.sprites.app
+Live demo (public, no login): https://garapan-scout.vercel.app
+
+> Mirror note (2026-12-29): the original demo ran on the Fly Sprite at
+> `garapan-scout-cae4u.sprites.app`. When the $1 Fly trial credit ran out,
+> that URL started returning HTTP 402, so the public demo was mirrored to
+> Vercel (free Hobby plan, `api/index.py` + `vercel.json`) to stay live for
+> judging. The mirror serves the same page and transparent scoring over the
+> seed data; live Scout searches through the Sprites connector only work
+> inside the Sprite, and the mirror says so instead of failing silently.
 
 ## How the connector is used
 

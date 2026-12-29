@@ -34,7 +34,7 @@ a{color:#9be7ff}footer{text-align:center;opacity:.7;font-size:12px;padding:18px}
 #msg{white-space:pre-wrap;font-size:14px;background:#081f15;border-radius:12px;padding:12px;display:none}
 </style></head><body>
 <header><h1>🎄 Garapan Scout</h1>
-<div class="sub">Agent pribadi di Fly Sprite · ingat deadline · nilai gratis/deposit · satu next step</div></header>
+<div class="sub">Agent pribadi di Fly Sprite (mirror demo di Vercel) · ingat deadline · nilai gratis/deposit · satu next step</div></header>
 <div class="wrap">
 <div class="today" id="today">Memuat…</div>
 <button id="scoutBtn">🔭 Scout garapan baru (via Sprites connector)</button>
